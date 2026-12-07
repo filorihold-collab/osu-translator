@@ -1,24 +1,44 @@
-﻿osu! Translator v0.7.0 — Crimson Sakura
+﻿osu! Translator v0.7.0 - Crimson Sakura
 THIRD-PARTY NOTICES
 
 Qt 6.12.1
 License: LGPL v3 (applicable components)
 Website: https://www.qt.io/
-Source code: https://code.qt.io/
-License files: licenses/Qt-LGPL-3.0.txt
-               licenses/Qt-GPL-3.0.txt
+Source: https://code.qt.io/
+Source archive: Qt-6.12.1-Source.tar.gz
+License files:
+  licenses/Qt-LGPL-3.0.txt
+  licenses/Qt-GPL-3.0.txt
 
-Users may replace the LGPL-covered Qt libraries
+Users may replace LGPL-covered Qt libraries
 with compatible modified versions.
 Reverse engineering for debugging such modifications
 is permitted under the applicable LGPL terms.
 
-llama.cpp
+GCC Runtime 15.1.0
+Libraries:
+  libgcc_s_seh-1.dll
+  libstdc++-6.dll
+License: GPL with GCC Runtime Library Exception
+Upstream: https://gcc.gnu.org/
+License files: licenses/MinGW/gcc/
+
+MinGW-w64 / Winpthreads
+Library: libwinpthread-1.dll
+Distribution: MinGW-Builds x86_64-posix-seh-rev0
+Upstream: https://www.mingw-w64.org/
+License files:
+  licenses/MinGW/mingw-w64/
+  licenses/MinGW/winpthreads/
+
+llama.cpp b13042
 License: MIT
-Source: https://github.com/ggml-org/llama.cpp
+Downloaded separately during installation.
+Source: https://github.com/ggml-org/llama.cpp/tree/b13042
 
 Qwen3-4B-GGUF
 License: Apache 2.0
+Downloaded separately during installation.
 Source: https://huggingface.co/Qwen/Qwen3-4B-GGUF
 
 Exo 2
