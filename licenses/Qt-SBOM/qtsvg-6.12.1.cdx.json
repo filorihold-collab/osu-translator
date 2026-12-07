@@ -1,0 +1,518 @@
+{
+  "components": [
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-system-build-tool-CMake-ac9c103961f8",
+      "name": "CMake",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "4.3.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-system-build-tool-CMake-generator-Ninja-ac9c103961f8",
+      "name": "CMake generator Ninja",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "1.10.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-system-build-tool-Compiler-GNU-ac9c103961f8",
+      "name": "Compiler GNU",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "15.1.0"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:4c5126a8-7b84-5653-9187-4f2b3c1e7240/1#SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad"
+        }
+      ],
+      "name": "Core",
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:4c5126a8-7b84-5653-9187-4f2b3c1e7240/1#SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad"
+        }
+      ],
+      "name": "Gui",
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-system-build-tool-Linker-ac9c103961f8",
+      "name": "Linker ",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-72f8714723ad",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:4c5126a8-7b84-5653-9187-4f2b3c1e7240/1#SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-72f8714723ad"
+        }
+      ],
+      "name": "PlatformModuleInternal",
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-72f8714723ad",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:4c5126a8-7b84-5653-9187-4f2b3c1e7240/1#SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-72f8714723ad"
+        }
+      ],
+      "name": "PlatformPluginInternal",
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-ac9c103961f8",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "QSvgIconPlugin",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "QT_PLUGIN"
+        },
+        {
+          "name": "qt:sbom:is_qt_entity_type",
+          "value": "true"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/qt/qtsvg@ce2d978?library_name=QSvgIconPlugin#src/plugins/iconengines/svgiconengine"
+        },
+        {
+          "name": "spdx:external-reference:security:cpe23",
+          "value": "cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*"
+        }
+      ],
+      "purl": "pkg:generic/TheQtCompany/qtsvg-QSvgIconPlugin@ce2d978?library_name=QSvgIconPlugin&vcs_url=https://code.qt.io/qt/qtsvg.git%40ce2d978#src/plugins/iconengines/svgiconengine",
+      "supplier": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-ac9c103961f8",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "QSvgPlugin",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "QT_PLUGIN"
+        },
+        {
+          "name": "qt:sbom:is_qt_entity_type",
+          "value": "true"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/qt/qtsvg@ce2d978?library_name=QSvgPlugin#src/plugins/imageformats/svg"
+        },
+        {
+          "name": "spdx:external-reference:security:cpe23",
+          "value": "cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*"
+        }
+      ],
+      "purl": "pkg:generic/TheQtCompany/qtsvg-QSvgPlugin@ce2d978?library_name=QSvgPlugin&vcs_url=https://code.qt.io/qt/qtsvg.git%40ce2d978#src/plugins/imageformats/svg",
+      "supplier": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "Svg",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "QT_MODULE"
+        },
+        {
+          "name": "qt:sbom:is_qt_entity_type",
+          "value": "true"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/qt/qtsvg@ce2d978?library_name=Svg#src/svg"
+        },
+        {
+          "name": "spdx:external-reference:security:cpe23",
+          "value": "cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*"
+        }
+      ],
+      "purl": "pkg:generic/TheQtCompany/qtsvg-Svg@ce2d978?library_name=Svg&vcs_url=https://code.qt.io/qt/qtsvg.git%40ce2d978#src/svg",
+      "supplier": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtsvg-qt-module-SvgWidgets-ac9c103961f8",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "cpe": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "LGPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "SvgWidgets",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "QT_MODULE"
+        },
+        {
+          "name": "qt:sbom:is_qt_entity_type",
+          "value": "true"
+        },
+        {
+          "name": "spdx:external-reference:package-manager:purl",
+          "value": "pkg:github/qt/qtsvg@ce2d978?library_name=SvgWidgets#src/svgwidgets"
+        },
+        {
+          "name": "spdx:external-reference:security:cpe23",
+          "value": "cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*"
+        }
+      ],
+      "purl": "pkg:generic/TheQtCompany/qtsvg-SvgWidgets@ce2d978?library_name=SvgWidgets&vcs_url=https://code.qt.io/qt/qtsvg.git%40ce2d978#src/svgwidgets",
+      "supplier": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library",
+      "version": "6.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-qtbase-qt-module-Widgets-72f8714723ad",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:4c5126a8-7b84-5653-9187-4f2b3c1e7240/1#SPDXRef-Package-qtbase-qt-module-Widgets-72f8714723ad"
+        }
+      ],
+      "name": "Widgets",
+      "type": "library",
+      "version": "6.12.1"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad"
+    },
+    {
+      "ref": "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad"
+    },
+    {
+      "ref": "SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-72f8714723ad"
+    },
+    {
+      "ref": "SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-72f8714723ad"
+    },
+    {
+      "ref": "SPDXRef-Package-qtbase-qt-module-Widgets-72f8714723ad"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-qt-module-SvgWidgets-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-system-build-tool-CMake-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-system-build-tool-CMake-generator-Ninja-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-system-build-tool-Compiler-GNU-ac9c103961f8",
+        "SPDXRef-Package-qtsvg-system-build-tool-Linker-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-72f8714723ad"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-Widgets-72f8714723ad",
+        "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-qt-module-SvgWidgets-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-72f8714723ad",
+        "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtbase-qt-module-Core-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-Gui-72f8714723ad",
+        "SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-72f8714723ad",
+        "SPDXRef-Package-qtsvg-qt-module-Svg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtsvg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-system-build-tool-CMake-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtsvg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-system-build-tool-CMake-generator-Ninja-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtsvg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-system-build-tool-Compiler-GNU-ac9c103961f8"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-qtsvg-ac9c103961f8"
+      ],
+      "ref": "SPDXRef-Package-qtsvg-system-build-tool-Linker-ac9c103961f8"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      {
+        "name": "TheQtCompany"
+      }
+    ],
+    "component": {
+      "bom-ref": "SPDXRef-Package-qtsvg-ac9c103961f8",
+      "description": "Built by CMake 4.3.2 with RelWithDebInfo configuration for Windows (AMD64)\nqtsvg was configured with:\n    qt-configure-module <sources>/qtsvg -- -DFFMPEG_DIR=C:\\FFmpeg-n9.0.2\\build\\mingw\\installed -DQT_DEPLOY_FFMPEG=TRUE -DCMAKE_IGNORE_PREFIX_PATH=C:/strawberry/c -DCMAKE_MAKE_PROGRAM=C:\\Utils\\Ninja\\ninja.exe -DQT_INSTALL_CONFIG_INFO_FILES=ON -DQT_GENERATE_SBOM=ON -DQT_GENERATE_SOURCE_SBOM=ON -DQT_SBOM_VERIFY_SPDX_V2=ON -DQT_SBOM_REQUIRE_GENERATE_SPDX_V2_JSON=ON -DQT_SBOM_REQUIRE_VERIFY_SPDX_V2=ON -DQT_SBOM_VERIFY_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_GENERATE_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_VERIFY_CYDX_V1_6=ON -DQT_SBOM_PYTHON_INTERP=C:\\Python310_64\\python.exe -DQT_SBOM_PYTHON_APPS_PATH=C:\\Python310_64\\Scripts -DQT_LINT_SOURCE_SBOM=ON -DQT_INTERNAL_SBOM_DEFAULT_CHECKS=ON -DQT_INTERNAL_SBOM_AUDIT=ON -DQT_INTERNAL_SBOM_AUDIT_NO_ERROR=ON -DQT_BUILD_TESTS=OFF -DCMAKE_AUTOGEN_VERBOSE=ON -DCMAKE_MESSAGE_LOG_LEVEL=STATUS -DCMAKE_C_COMPILER_LAUNCHER=sccache -DCMAKE_CXX_COMPILER_LAUNCHER=sccache\n\n",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "git://code.qt.io/qt/qtsvg.git@ce2d9787bf7c6e4d9ab79b33b99ebbcfec7aef00"
+        }
+      ],
+      "manufacturer": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "name": "qtsvg",
+      "supplier": {
+        "name": "TheQtCompany",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "framework",
+      "version": "ce2d978+HEAD"
+    },
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "manufacturer": {
+      "name": "TheQtCompany",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "supplier": {
+      "name": "TheQtCompany",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "timestamp": "2026-11-16T16:32:56+00:00",
+    "tools": {
+      "components": [
+        {
+          "description": "Build system tool used to build the project.",
+          "name": "cmake",
+          "type": "application",
+          "version": "4.3.2"
+        }
+      ]
+    }
+  },
+  "serialNumber": "urn:uuid:bc4e0469-001c-57a5-a089-26706d583843",
+  "version": 1,
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6"
+}
