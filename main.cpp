@@ -504,8 +504,22 @@ private:
         if (!draftResult_.isEmpty()) draftLabel_->setText(draftResult_);
         else if (draftJob_ || draftSubmitted_ != draftRevision_) draftLabel_->setText(QStringLiteral("AI…"));
         copy_->setEnabled(draftVerified_ && !draftResult_.isEmpty()); replace_->setEnabled(draftVerified_ && !draftResult_.isEmpty());
-        if (!panel_->isVisible()) { panel_->resize(360,90); panel_->show(); }
-        SetWindowPos(reinterpret_cast<HWND>(panel_->winId()),HWND_TOPMOST,area.x(),area.y()-110,0,0,SWP_NOSIZE|SWP_NOACTIVATE);
+        if (!panel_->isVisible()) { panel_->resize(360,65); panel_->show(); }
+        const HWND hwnd = reinterpret_cast<HWND>(panel_->winId());
+
+        RECT panelRect{};
+        GetWindowRect(hwnd, &panelRect);
+
+        MONITORINFO mi{};
+        mi.cbSize = sizeof(mi);
+        GetMonitorInfoW(MonitorFromWindow(hwnd, MONITOR_DEFAULTTONEAREST), &mi);
+
+        const int panelHeight = panelRect.bottom - panelRect.top;
+        const int y = qMin(area.bottom() + 6,
+                           int(mi.rcWork.bottom) - panelHeight - 5);
+
+        SetWindowPos(hwnd, HWND_TOPMOST, area.x(), y,
+                     0, 0, SWP_NOSIZE | SWP_NOACTIVATE);
     }
 
     void pumpTranslations()
