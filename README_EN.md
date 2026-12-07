@@ -66,3 +66,10 @@ Example: `Давайте сыграем карту полегче.` → `Let's p
 Translation uses a local Qwen3 4B model and llama.cpp. After the required files are installed, translation itself does not require an online AI service. OCR and AI translations may contain errors; review messages before sending them.
 
 **Version: 0.6.2 Beta.** Full incoming/outgoing translation testing and compatibility across GPU configurations are not yet confirmed. This is an unofficial project and is not affiliated with osu!.
+
+## Missing mouse cursor
+
+If the mouse cursor is hidden while typing a message
+and you cannot click Copy or Replace, press Alt + Tab
+to switch to your desktop, then return to osu!lazer.
+This may restore the mouse cursor.
