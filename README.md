@@ -54,3 +54,9 @@ or endorsed by osu!, ppy or its developers.
 ## Release
 
 Current version: 0.7.0 — Crimson Sakura
+
+## Screenshots
+
+### Crimson Sakura Interface
+
+![Crimson Sakura](screenshots/crimson-sakura.png)
