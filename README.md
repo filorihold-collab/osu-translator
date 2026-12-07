@@ -32,3 +32,6 @@ ctest --test-dir build --output-on-failure
 Для тестов в `PATH` нужен каталог `bin` Qt, а в `QT_PLUGIN_PATH` можно указать его каталог `plugins`. Автоматическая проверка OCR использует установленный пакет en-US. Тест `build/component_tests.exe --live-translation` проверяет реальный англо-русский перевод и требует сети. Сценарий `tests/chat-window.ps1 -AutoAdvance` открывает локальную имитацию окна игры. В ней F2 добавляет сообщение, F3 переключает видимость чата и заголовок прохождения карты. Тест `build/component_tests.exe --fixture` проверяет захват и чтение строк этого окна, пока оно активно.
 
 Для упаковки скопируйте EXE в `release`, выполните `windeployqt --release` для этого EXE и оставьте рядом библиотеки среды выполнения используемого компилятора.
+## User Guide / Инструкция
+
+[English](README_EN.md) | [Русский](README_RU.md)
