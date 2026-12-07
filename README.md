@@ -60,3 +60,8 @@ Current version: 0.7.0 — Crimson Sakura
 ### Crimson Sakura Interface
 
 ![Crimson Sakura](screenshots/crimson-sakura.png)
+
+## License
+
+This project is licensed under the GNU General Public License v3.0.
+Third-party components retain their respective licenses.
