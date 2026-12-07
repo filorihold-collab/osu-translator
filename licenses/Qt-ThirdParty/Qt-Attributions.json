@@ -1,0 +1,2636 @@
+[
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2011-2018 The KDE community",
+        "CopyrightFile": "",
+        "Description": "Additional CMake modules.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://api.kde.org/ecm/",
+        "Id": "extra-cmake-modules",
+        "License": "BSD-3-Clause",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "extra-cmake-modules",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/cmake/3rdparty/extra-cmake-modules",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "tools"
+        ],
+        "QtUsage": "Used as part of the build system.",
+        "SecurityCritical": false,
+        "Version": "5.84.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2014 Alex Merry <alex.merry@kde.org>\nCopyright 2014 Martin Gräßlin <mgraesslin@kde.org>\nCopyright (c) 2006,2007 Laurent Montel, <montel@kde.org>\n",
+        "CopyrightFile": "",
+        "Description": "Additional CMake modules for graphics system dependencies.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://www.kde.org/",
+        "Id": "kwin",
+        "License": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "KWin",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/cmake/3rdparty/kwin",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "tools"
+        ],
+        "QtUsage": "Used as part of the build system.",
+        "SecurityCritical": false,
+        "Version": "5.13.4"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2005 The Android Open Source Project",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "",
+        "Id": "android-native-style",
+        "License": "Apache License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/android/LICENSE",
+        "LicenseId": "Apache-2.0",
+        "Name": "Native Style for Android",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/android",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Android platform plugin.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:blake2:blake2:*:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright 2012, Samuel Neves <sneves@dei.uc.pt>",
+        "CopyrightFile": "",
+        "Description": "BLAKE2 is a cryptographic hash function faster than MD5, SHA-1, SHA-2, and SHA-3, yet is at least as secure as the latest standard SHA-3.",
+        "DownloadLocation": "https://github.com/BLAKE2/BLAKE2/tree/ed1974ea83433eba7b2d95c5dcd9ac33cb847913",
+        "Files": "src/blake2b-ref.c src/blake2s-ref.c src/blake2.h src/blake2-impl.h",
+        "Homepage": "https://blake2.net/",
+        "Id": "blake2",
+        "License": "Creative Commons Zero v1.0 Universal or Apache License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/blake2/COPYING",
+        "LicenseId": "CC0-1.0 OR Apache-2.0",
+        "Name": "BLAKE2 (reference implementation)",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/BLAKE2/BLAKE2@ed1974ea83433eba7b2d95c5dcd9ac33cb847913"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/blake2",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": "ed1974ea83433eba7b2d95c5dcd9ac33cb847913"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2019-2026 Advanced Micro Devices, Inc. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "D3D12 Memory Allocator",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+        "Id": "d3d12memoryallocator",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "D3D12 Memory Allocator",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator@v3.1.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/D3D12MemoryAllocator",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Memory management for the D3D12 backend of QRhi.",
+        "SecurityCritical": false,
+        "Version": "v3.1.0"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:google:double-conversion:3.4.0:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright 2006-2012, the V8 project authors",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://github.com/google/double-conversion/releases/tag/v3.4.0",
+        "Files": "",
+        "Homepage": "https://github.com/google/double-conversion",
+        "Id": "doubleconversion",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/double-conversion/LICENSE",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/google/double-conversion@v3.4.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/double-conversion",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core. Configure with -system-doubleconversion or -no-doubleconversion to avoid.",
+        "SecurityCritical": false,
+        "Version": "3.4.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2001 Robert Penner",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "",
+        "Files": "easing.cpp",
+        "Homepage": "http://robertpenner.com/easing/",
+        "Id": "easing",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/easing/LICENSE",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Easing Equations by Robert Penner",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/easing",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QEasingCurve).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2019 Google LLC",
+        "CopyrightFile": "",
+        "Description": "A parser for emoji sequences.",
+        "DownloadLocation": "https://github.com/google/emoji-segmenter/releases/tag/0.4.0",
+        "Files": "",
+        "Homepage": "https://github.com/google/emoji-segmenter",
+        "Id": "emoji-segmenter",
+        "License": "Apache License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/Apache-2.0.txt",
+        "LicenseId": "Apache-2.0",
+        "Name": "Emoji Segmenter",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/google/emoji-segmenter@0.4.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/emoji-segmenter",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in QtGui for parsing complex emoji sequences. Can be configured using the -emojisegmenter option.",
+        "SecurityCritical": true,
+        "Version": "0.4.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2016 Intel Corporation\nCopyright (C) 2015 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "",
+        "Files": "forkfd.c forkfd.h forkfd_gcc.h",
+        "Homepage": "",
+        "Id": "forkfd",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/forkfd/LICENSE",
+        "LicenseId": "MIT",
+        "Name": "forkfd",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/forkfd",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used on most Unix platforms in Qt Core.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:freetype:freetype:2.15.0:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 2007-2014 Adobe Systems Incorporated\nCopyright (c) 2004-2026 Albert Chin-A-Young\nCopyright (c) 2018-2026 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 1996-2026 David Turner, Robert Wilhelm, Dominik Röttsches, and Werner Lemberg\nCopyright (c) 2004-2026 David Turner, Robert Wilhelm, Werner Lemberg and George Williams\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti\nCopyright (c) 2008-2026 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya\nCopyright (c) 2003-2026 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2005-2026 David Turner\nCopyright (c) 2007-2026 Derek Clegg and Michael Toftdal\nCopyright (c) 2007 Dmitry Timoshkov for Codeweavers\nCopyright (c) 2001-2015 Francesco Zappa Nardelli\nCopyright (c) 2005, 2007, 2008, 2013 George Williams\nCopyright (c) 2013-2026 Google, Inc. Google Author(s) Behdad Esfahbod and Stuart Gill\nCopyright (c) 2013-2022 Google, Inc.\nCopyright (c) 2003 Huw D M Davies for Codeweavers\nCopyright (c) 2010-2026 Joel Klinghed\nCopyright (c) 1996-2026 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2003-2026 Masatake YAMATO and Redhat K.K.\nCopyright (c) 2004-2026 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019-2026 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2009-2026 Oran Agra and Mickey Gabel\nCopyright (c) 2007-2026 Rahul Bhalerao <rahul.bhalerao@redhat.com>\nCopyright (c) 2002-2026 Roberto Alameda\nCopyright (c) 2015-2026 Werner Lemberg\nCopyright (c) 2004-2026 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019 nyorain\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, George Williams, and Dominik Röttsches\nCopyright (C) 2009, 2023  Red Hat, Inc.\n",
+        "CopyrightFile": "",
+        "Description": "FreeType is a freely available software library to render fonts.",
+        "DownloadLocation": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.gz",
+        "Files": "",
+        "Homepage": "http://www.freetype.org",
+        "Id": "freetype",
+        "License": "Freetype Project License or GNU General Public License v2.0 only",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/LICENSE.txt",
+        "LicenseId": "FTL OR GPL-2.0-only",
+        "Name": "Freetype 2",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/freetype/freetype@VER-2-15-0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+        "SecurityCritical": true,
+        "Version": "2.15.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler",
+        "CopyrightFile": "",
+        "Description": "FreeType is a freely available software library to render fonts.",
+        "DownloadLocation": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.gz",
+        "Files": "",
+        "Homepage": "http://www.freetype.org",
+        "Id": "freetype-zlib",
+        "License": "zlib License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/ZLIB-LICENSE.txt",
+        "LicenseId": "Zlib",
+        "Name": "Freetype 2 - zlib",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/src/gzip",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+        "SecurityCritical": true,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 2001-2014 Francesco Zappa Nardelli\n",
+        "CopyrightFile": "",
+        "Description": "FreeType is a freely available software library to render fonts.",
+        "DownloadLocation": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.gz",
+        "Files": "",
+        "Homepage": "http://www.freetype.org",
+        "Id": "freetype-bdf",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/BDF-LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Freetype 2 - Bitmap Distribution Format (BDF) support",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/src/bdf",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+        "SecurityCritical": true,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000-2014 Francesco Zappa Nardelli\nCopyright (c) 1990, 1994, 1998 The Open Group\n",
+        "CopyrightFile": "",
+        "Description": "FreeType is a freely available software library to render fonts.",
+        "DownloadLocation": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.gz",
+        "Files": "",
+        "Homepage": "http://www.freetype.org",
+        "Id": "freetype-pcf",
+        "License": "MIT License and MIT Open Group variant",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/PCF-LICENSE.txt",
+        "LicenseId": "MIT AND MIT-open-group",
+        "Name": "Freetype 2 - Portable Compiled Format (PCF) support",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/freetype/src/pcf",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+        "SecurityCritical": true,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:gradle:gradle:9.5.1:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (C) 2025 Gradle Inc.",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://github.com/gradle/gradle/releases/tag/v9.5.1",
+        "Files": "",
+        "Homepage": "https://gradle.org",
+        "Id": "android-gradle-wrapper",
+        "License": "Apache License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/gradle/LICENSE",
+        "LicenseId": "Apache-2.0",
+        "Name": "Gradle wrapper",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/gradle/gradle@v9.5.1"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/gradle",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "tools"
+        ],
+        "QtUsage": "Needed to create Android packages",
+        "SecurityCritical": false,
+        "Version": "9.5.1"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:harfbuzz_project:harfbuzz:15.1.0:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright © 2010-2022  Google, Inc.\nCopyright © 2015-2020  Ebrahim Byagowi\nCopyright © 2019,2020  Facebook, Inc.\nCopyright © 2012,2015  Mozilla Foundation\nCopyright © 2011  Codethink Limited\nCopyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)\nCopyright © 2009  Keith Stribley\nCopyright © 2011  Martin Hosken and SIL International\nCopyright © 2007  Chris Wilson\nCopyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod\nCopyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.\nCopyright © 1998-2005  David Turner and Werner Lemberg\nCopyright © 2016  Igalia S.L.\nCopyright © 2022  Matthias Clasen\nCopyright © 2018,2021  Khaled Hosny\nCopyright © 2018,2019,2020  Adobe, Inc\nCopyright © 2013-2015  Alexei Podtelezhnikov\n",
+        "CopyrightFile": "",
+        "Description": "HarfBuzz is an OpenType text shaping engine.",
+        "DownloadLocation": "https://github.com/harfbuzz/harfbuzz/releases/tag/15.1.0",
+        "Files": "",
+        "Homepage": "http://harfbuzz.org",
+        "Id": "harfbuzz-ng",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/harfbuzz-ng/COPYING",
+        "LicenseId": "MIT",
+        "Name": "HarfBuzz-NG",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/harfbuzz/harfbuzz@15.1.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/harfbuzz-ng",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt GUI. Configure with -system-harfbuzz to force the use of the system library, or -qt-harfbuzz to link statically to the library that is bundled with your Qt version.",
+        "SecurityCritical": true,
+        "Version": "15.1.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright International Color Consortium, 2015",
+        "CopyrightFile": "",
+        "Description": "An ICC color profile for PDF/A-1b compatible PDF files.",
+        "DownloadLocation": "",
+        "Files": "sRGB2014.icc",
+        "Homepage": "http://www.color.org/",
+        "Id": "icc-srgb-color-profile",
+        "License": "International Color Consortium License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/icc/LICENSE.txt",
+        "LicenseId": "LicenseRef-ICC-License",
+        "Name": "sRGB color profile icc file",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/icc-sRGB-color-profile?download_url=http://www.color.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/icc",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Gui (Embedded into PDF/A-1b files generated by QPrinter/QPdfWriter).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:libjpeg-turbo:libjpeg-turbo:3.2.1:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "",
+        "CopyrightFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libjpeg/COPYRIGHT.txt",
+        "Description": "The Independent JPEG Group's JPEG software",
+        "DownloadLocation": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.0/libjpeg-turbo-3.2.1.tar.gz",
+        "Files": "",
+        "Homepage": "http://libjpeg-turbo.virtualgl.org/",
+        "Id": "libjpeg",
+        "License": "Independent JPEG Group License and BSD 3-Clause \"New\" or \"Revised\" License",
+        "LicenseFiles": [
+            "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libjpeg/LICENSE",
+            "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libjpeg/ijg-license.txt"
+        ],
+        "LicenseId": "IJG AND BSD-3-Clause",
+        "Name": "LibJPEG-turbo",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/libjpeg-turbo/libjpeg-turbo@3.2.1"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libjpeg",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the qjpeg image plugin. Configure with -system-libjpeg or -no-libjpeg to avoid.",
+        "SecurityCritical": true,
+        "Version": "3.2.1"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:libpng:libpng:1.6.59:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 1995-2026 The PNG Reference Library Authors\nCopyright (c) 2000-2026 Cosmin Truta\nCopyright (c) 1998-2018 Glenn Randers-Pehrson\nCopyright (c) 1996-1997 Andreas Dilger\nCopyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.\nCopyright (c) 2000-2017 Simon-Pierre Cadieux\nCopyright (c) 2000-2017 Eric S. Raymond\nCopyright (c) 2000-2017 Mans Rullgard\nCopyright (c) 2000-2017 Gilles Vollant\nCopyright (c) 2000-2017 James Yu\nCopyright (c) 2000-2017 Mandar Sahastrabuddhe\nCopyright (c) 1998-2000 Tom Lane\nCopyright (c) 1998-2000 Willem van Schaik\nCopyright (c) 1996-1997 John Bowler\nCopyright (c) 1996-1997 Kevin Bracey\nCopyright (c) 1996-1997 Sam Bushell\nCopyright (c) 1996-1997 Magnus Holmgren\nCopyright (c) 1996-1997 Greg Roelofs\nCopyright (c) 1996-1997 Tom Tanner\nCopyright (c) 1995-1996 Dave Martindale\nCopyright (c) 1995-1996 Paul Schmidt\nCopyright (c) 1995-1996 Tim Wegner\n",
+        "CopyrightFile": "",
+        "Description": "libpng is the official PNG reference library.",
+        "DownloadLocation": "https://download.sourceforge.net/libpng/libpng-1.6.59.tar.xz",
+        "Files": "",
+        "Homepage": "http://www.libpng.org/pub/png/libpng.html",
+        "Id": "libpng",
+        "License": "libpng License and PNG Reference Library version 2",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpng/LICENSE",
+        "LicenseId": "Libpng AND libpng-2.0",
+        "Name": "LibPNG",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/pnggroup/libpng@v1.6.59"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpng",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the qpng image plugin. Configure with -system-libpng or -no-libpng to avoid.",
+        "SecurityCritical": true,
+        "Version": "1.6.59"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "The list was originally provided by Jo Hermans <jo.hermans@gmail.com>.\nIt is now maintained on github (https://github.com/publicsuffix/list).",
+        "CopyrightFile": "",
+        "Description": "The Public Suffix List is an initiative of Mozilla,\nbut is maintained as a community resource. It is available for use in any software,\nbut was originally created to meet the needs of browser manufacturers.\nIt allows browsers to, for example:\n\n- Avoid privacy-damaging \"supercookies\" being set for high-level domain name suffixes\n\n- Highlight the most important part of a domain name in the user interface\n\n- Accurately sort history entries by site",
+        "DownloadLocation": "https://publicsuffix.org/list/public_suffix_list.dat",
+        "Files": "psl_data.cpp",
+        "Homepage": "http://publicsuffix.org/",
+        "Id": "psl-data",
+        "License": "Mozilla Public License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpsl/PSL-LICENSE.txt",
+        "LicenseId": "MPL-2.0",
+        "Name": "The Public Suffix List",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/psl-data@e452c7058d6946bd76952b128c12f5ce87a5acb8?download_url=https://publicsuffix.org/list/public_suffix_list.dat"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpsl",
+        "QDocModule": "qtnetwork",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Network to avoid setting \"supercookies\" in the cookie jar\nsupported by Qt (by the QNetworkCookieJar class).",
+        "SecurityCritical": false,
+        "Version": "2026-05-14_08-35-31_UTC"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2014-2016 The Chromium Authors. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "Libpsl allows checking domains against the Public Suffix List.",
+        "DownloadLocation": "",
+        "Files": "src/lookup_string_in_fixed_set.c src/psl-make-dafsa",
+        "Homepage": "https://github.com/rockdaboot/libpsl",
+        "Id": "libpsl",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpsl/src/LICENSE.chromium",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "libpsl - C library to handle the Public Suffix List",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/rockdaboot/libpsl@664f3dc85259ec65e30248a61fa1c45b7b0e4c3f"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/libpsl",
+        "QDocModule": "qtnetwork",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used to compress the embedded copy of publicsuffix list and\nto lookup entries in it.",
+        "SecurityCritical": false,
+        "Version": "664f3dc85259ec65e30248a61fa1c45b7b0e4c3f"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Written by Alexander Peslyak - better known as Solar Designer <solar@openwall.com> - in 2001, and placed in the public domain. There's absolutely no warranty.",
+        "CopyrightFile": "",
+        "Description": "An OpenSSL-compatible implementation of the RSA Data Security, Inc. MD4 Message-Digest Algorithm.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "",
+        "Id": "md4",
+        "License": "Public Domain",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/CC0-1.0.txt",
+        "LicenseId": "CC0-1.0",
+        "Name": "MD4",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/md4",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:md4c_project:md4c:0.6.0:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright © 2016-2026 Martin Mitáš",
+        "CopyrightFile": "",
+        "Description": "A CommonMark-compliant Markdown parser.",
+        "DownloadLocation": "https://github.com/mity/md4c/releases/tag/v0.6.0",
+        "Files": "",
+        "Homepage": "https://github.com/mity/md4c",
+        "Id": "md4c",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/md4c/LICENSE.md",
+        "LicenseId": "MIT",
+        "Name": "MD4C",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/mity/md4c@v0.6.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/md4c",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in QTextDocument if configured with textmarkdownreader.",
+        "SecurityCritical": true,
+        "Version": "0.6.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Written by Colin Plumb in 1993, no copyright is claimed. Ian Jackson <ian@chiark.greenend.org.uk>.",
+        "CopyrightFile": "",
+        "Description": "MD5 message-digest algorithm.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "",
+        "Id": "md5",
+        "License": "Public Domain",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/CC0-1.0.txt",
+        "LicenseId": "CC0-1.0",
+        "Name": "MD5",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/md5",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:pcre:pcre2:10.49:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 1997-2007 University of Cambridge\nCopyright (c) 2007-2024 Philip Hazel\nCopyright (c) 2010-2024 Zoltan Herczeg\n",
+        "CopyrightFile": "",
+        "Description": "The PCRE library is a set of functions that implement regular expression pattern matching using the same syntax and semantics as Perl 5.",
+        "DownloadLocation": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+        "Files": "",
+        "Homepage": "http://www.pcre.org/",
+        "Id": "pcre2",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License with PCRE2 binary-like Packages Exception",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pcre2/LICENCE.md",
+        "LicenseId": "LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception",
+        "Name": "PCRE2",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/PCRE2Project/pcre2@pcre2-10.49"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pcre2",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QRegularExpression).",
+        "SecurityCritical": true,
+        "Version": "10.49"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:pcre:pcre2:10.49:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright Zoltan Herczeg",
+        "CopyrightFile": "",
+        "Description": "The PCRE library is a set of functions that implement regular expression pattern matching using the same syntax and semantics as Perl 5.",
+        "DownloadLocation": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+        "Files": "",
+        "Homepage": "http://www.pcre.org/",
+        "Id": "pcre2-sljit",
+        "License": "BSD 2-clause \"Simplified\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pcre2/LICENSE-SLJIT",
+        "LicenseId": "BSD-2-Clause",
+        "Name": "PCRE2 - Stack-less Just-In-Time Compiler",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/PCRE2Project/pcre2@pcre2-10.49"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pcre2/deps/sljit",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QRegularExpression).",
+        "SecurityCritical": true,
+        "Version": "10.49"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2009 Nokia Corporation",
+        "CopyrightFile": "",
+        "Description": "pixman is a library that provides low-level pixel manipulation features such as image compositing and trapezoid rasterization.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "http://www.pixman.org/",
+        "Id": "pixman",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pixman/LICENSE",
+        "LicenseId": "MIT",
+        "Name": "Pixman",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/pixman@0.17.12?download_url=http://www.pixman.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/pixman",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt GUI on ARM NEON.",
+        "SecurityCritical": false,
+        "Version": "0.17.12"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2011 IETF Trust and the persons identified as authors of the code.",
+        "CopyrightFile": "",
+        "Description": "Implements the Secure Hash Algorithms SHA 384 and SHA-521",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "",
+        "Id": "rfc6234",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/rfc6234/LICENSE",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Secure Hash Algorithms SHA-384 and SHA-512",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/rfc6234",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash and QMessageAuthenticationCode)",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) Dominik Reichl <dominik.reichl@t-online.de>\nCopyright (C) 2016 The Qt Company Ltd\n",
+        "CopyrightFile": "",
+        "Description": "Implements the Secure Hash Algorithms SHA 1",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "http://www.dominik-reichl.de/projects/csha1/",
+        "Id": "sha1",
+        "License": "Public Domain",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+        "LicenseId": "LicenseRef-SHA1-Public-Domain",
+        "Name": "Secure Hash Algorithm SHA-1",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/csha1?download_url=https://www.dominik-reichl.de/projects/csha1/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sha1",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 1998-2013, Brian Gladman, Worcester, UK. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "SHA-3, originally known as Keccak, is a cryptographic hash function.",
+        "DownloadLocation": "",
+        "Files": "brg_endian.h",
+        "Homepage": "",
+        "Id": "sha3_endian",
+        "License": "BSD 2-clause \"Simplified\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sha3/BRG_ENDIAN_LICENSE",
+        "LicenseId": "BSD-2-Clause",
+        "Name": "Secure Hash Algorithm SHA-3 - brg_endian",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/BrianGladman/sha@1.0.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sha3",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": "1.0.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Guido Bertoni, Joan Daemen, Michaël Peeters and Gilles Van Assche.\nTo the extent possible under law, the implementers have waived all copyright\nand related or neighboring rights to the source code in this file.",
+        "CopyrightFile": "",
+        "Description": "SHA-3, originally known as Keccak, is a cryptographic hash function.",
+        "DownloadLocation": "",
+        "Files": "KeccakF-1600-32-rvk.macros KeccakF-1600-32.macros KeccakF-1600-64.macros KeccakF-1600-interface.h KeccakF-1600-opt32.c KeccakF-1600-opt64.c KeccakF-1600-unrolling.macros KeccakNISTInterface.c KeccakNISTInterface.h KeccakSponge.c KeccakSponge.h",
+        "Homepage": "",
+        "Id": "sha3_keccak",
+        "License": "Creative Commons Zero v1.0 Universal",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sha3/CC0_LICENSE",
+        "LicenseId": "CC0-1.0",
+        "Name": "Secure Hash Algorithm SHA-3 - Keccak",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/sha3_keccak@3.2?download_url=https://keccak.team/obsolete/KeccakReferenceAndOptimized-3.2.zip"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sha3",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QCryptographicHash).",
+        "SecurityCritical": false,
+        "Version": "3.2"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2012-2014 Jean-Philippe Aumasson\nCopyright (C) 2012-2014 Daniel J. Bernstein <djb@cr.yp.to>\nCopyright (C) 2016 Intel Corporation\n",
+        "CopyrightFile": "",
+        "Description": "Implements the SipHash algorithm.",
+        "DownloadLocation": "https://raw.githubusercontent.com/veorq/SipHash/adcbf09b1684a718f594faa650ffc56bacdb0777/siphash24.c",
+        "Files": "siphash.cpp",
+        "Homepage": "https://131002.net/siphash/",
+        "Id": "siphash",
+        "License": "Creative Commons Zero v1.0 Universal",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/CC0-1.0.txt",
+        "LicenseId": "CC0-1.0",
+        "Name": "SipHash Algorithm",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/veorq/SipHash@adcbf09b1684a718f594faa650ffc56bacdb0777"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/siphash",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QHash)",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:sqlite:sqlite:3.54.1:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "The authors disclaim copyright to the source code. However, a license can be obtained if needed.",
+        "CopyrightFile": "",
+        "Description": "SQLite is a small C library that implements a self-contained, embeddable, zero-configuration SQL database engine.",
+        "DownloadLocation": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
+        "Files": "",
+        "Homepage": "https://www.sqlite.org/",
+        "Id": "sqlite",
+        "License": "SQLite Blessing",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/blessing.txt",
+        "LicenseId": "blessing",
+        "Name": "SQLite",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/sqlite/sqlite@version-3.54.1"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/sqlite",
+        "QDocModule": "qtsql",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt SQL Lite plugin. Configure Qt with -system-sqlite or -no-sqlite to avoid.",
+        "SecurityCritical": true,
+        "Version": "3.54.1"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:tinycbor:tinycbor:7.1:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (C) 2015-2026 Intel Corporation",
+        "CopyrightFile": "",
+        "Description": "Concise Binary Object Representation (CBOR) Library",
+        "DownloadLocation": "https://github.com/intel/tinycbor/archive/v7.1/tinycbor-7.1.tar.gz",
+        "Files": "",
+        "Homepage": "https://github.com/intel/tinycbor",
+        "Id": "tinycbor",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/tinycbor/LICENSE",
+        "LicenseId": "MIT",
+        "Name": "TinyCBOR",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/intel/tinycbor@v7.1"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/tinycbor",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used for QCborStreamReader and QCborStreamWriter.",
+        "SecurityCritical": true,
+        "Version": "7.1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "Vulkan Memory Allocator",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator",
+        "Id": "vulkanmemoryallocator",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Vulkan Memory Allocator",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator@v3.3.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/VulkanMemoryAllocator",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Memory management for the Vulkan backend of QRhi.",
+        "SecurityCritical": false,
+        "Version": "3.3.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2003 by Bitstream, Inc\nCopyright (c) 2006 by Tavmjong Bah\n(c) American Mathematical Society\n",
+        "CopyrightFile": "",
+        "Description": "The DejaVu fonts are a font family based on the Vera Fonts.",
+        "DownloadLocation": "",
+        "Files": "DejaVuSans.ttf DejaVuSansMono.ttf",
+        "Homepage": "https://dejavu-fonts.github.io/",
+        "Id": "dejayvu",
+        "License": "Bitstream Vera Font License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wasm/DEJAVU-LICENSE",
+        "LicenseId": "Bitstream-Vera",
+        "Name": "DejaVu Fonts",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/dejayvu@2.37?download_url=https://dejavu-fonts.github.io/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wasm",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used for WebAssembly platform.",
+        "SecurityCritical": false,
+        "Version": "2.37"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2017 David Edmundson",
+        "CopyrightFile": "",
+        "Description": "Attach a dbus menu to a window",
+        "DownloadLocation": "https://invent.kde.org/libraries/plasma-wayland-protocols/-/blob/v1.14.0/src/protocols/appmenu.xml",
+        "Files": "appmenu.xml",
+        "Homepage": "https://kde.org",
+        "Id": "appmenu",
+        "License": "GNU Lesser General Public License 2.1 or later",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/appmenu/LGPL-2.1-or-later.txt",
+        "LicenseId": "LGPL-2.1-or-later",
+        "Name": "Wayland KDE DBus Menu Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/appmenu",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2019 Sebastian Wick\nCopyright 2019 Erwin Burema\nCopyright 2020 AMD\nCopyright 2020-2024 Collabora, Ltd.\nCopyright 2024 Xaver Hugl\nCopyright 2022-2025 Red Hat, Inc.",
+        "CopyrightFile": "",
+        "Description": "An extension to use different colorspaces from sRGB",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/raw/1.45/staging/color-management/color-management-v1.xml",
+        "Files": "color-management-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-color-management-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/color-management/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Color Management Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/color-management",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2022 Kenny Levinsen",
+        "CopyrightFile": "",
+        "Description": "Send a preferred scale to different clients",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/raw/1.31/unstable/fractional-scale/fractional-scale-v1.xml",
+        "Files": "fractional-scale-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "fractional-scale-v1",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/fractional-scale/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Fractional Scale Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/fractional-scale",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2016 Yong Bakos\nCopyright © 2015 Jason Ekstrand\nCopyright © 2015 Jonas Ådahl",
+        "CopyrightFile": "",
+        "Description": "A Wayland shell for displaying a single surface per output",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/unstable/fullscreen-shell/fullscreen-shell-unstable-v1.xml",
+        "Files": "fullscreen-shell-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-fullscreen-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/fullscreen-shell/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Fullscreen Shell Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/fullscreen-shell",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "unstable v1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2014, 2015 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "The linux dmabuf protocol is a way to create dmabuf-based wl_buffers",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/blob/1.47/stable/linux-dmabuf/linux-dmabuf-v1.xml",
+        "Files": "linux-dmabuf-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-linux-dmabuf-v1",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/linux-dmabuf/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Linux Dmabuf V1 Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/linux-dmabuf",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor",
+        "SecurityCritical": false,
+        "Version": "v1, version 5"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2014, 2015 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "The linux dmabuf protocol is a way to create dmabuf-based wl_buffers",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/unstable/linux-dmabuf/linux-dmabuf-unstable-v1.xml",
+        "Files": "linux-dmabuf-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-linux-dmabuf-unstable-v1",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/linux-dmabuf/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Linux Dmabuf Unstable V1 Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/linux-dmabuf",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor",
+        "SecurityCritical": false,
+        "Version": "unstable v1, version 3"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2015, 2016 Red Hat",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://cgit.freedesktop.org/wayland/wayland-protocols/plain/unstable/pointer-gestures/pointer-gestures-unstable-v1.xml",
+        "Files": "pointer-gestures-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-pointer-gestures-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/pointer-gestures/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Pointer Gestures Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/pointer-gestures",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "unstable v1, version 2"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2024 Neal Gompa\nCopyright © 2024 Xaver Hugl\nCopyright © 2024 Matthias Klumpp\nCopyright © 2024 Vlad Zahorodnii",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://cgit.freedesktop.org/wayland/wayland-protocols/plain/staging/pointer-warp/pointer-warp-v1.xml",
+        "Files": "pointer-warp-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-pointer-warp-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/pointer-warp/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Pointer Warp Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/pointer-warp",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "version 1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2013, 2014 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "The presentaton time protocol is a way to get presentation timing feedback.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/stable/presentation-time/presentation-time.xml",
+        "Files": "presentation-time.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "presentation-time.xml",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/presentation-time/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Presentation Time Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/presentation-time",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2013-2014 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "The Wayland scaler extension allows a client to scale or crop a surface without modifying the buffer",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/weston/raw/1.11/protocol/scaler.xml",
+        "Files": "scaler.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-scaler-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/scaler/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Scaler Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/scaler",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor API",
+        "SecurityCritical": false,
+        "Version": "2"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2018 Mike Blumenkrantz\nCopyright 2018 Samsung Electronics Co., Ltd\nCopyright 2018 Red Hat Inc.",
+        "CopyrightFile": "",
+        "Description": "An extension to restore window positions",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/blob/main/staging/xdg-session-management/xdg-session-management-v1.xml?ref_type=heads",
+        "Files": "xdg-session-management-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-session-management-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/session-management/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Session Management Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/session-management",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "experimental V1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2014 © Stephen \"Lyude\" Chandler Paul\nCopyright 2015-2016 © Red Hat, Inc.",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://cgit.freedesktop.org/wayland/wayland-protocols/plain/unstable/tablet/tablet-unstable-v2.xml",
+        "Files": "tablet-unstable-v2.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-tablet-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/tablet/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Tablet Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/tablet",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "unstable v2, version 1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2012, 2013 Intel Corporation",
+        "CopyrightFile": "",
+        "Description": "Adds support for text input and input methods to applications running on Wayland servers that only support text-input-unstable-v1.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/blob/main/unstable/text-input/text-input-unstable-v1.xml",
+        "Files": "text-input-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-text-input-unstable-v1",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v1/../../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Text Input Protocol v1",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v1",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "unstable v1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen",
+        "CopyrightFile": "",
+        "Description": "Adds support for text input and input methods to applications.",
+        "DownloadLocation": "",
+        "Files": "text-input-unstable-v2.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-text-input-unstable-v2",
+        "License": "HPND License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v2/HPND_LICENSE.txt",
+        "LicenseId": "HPND",
+        "Name": "Wayland Text Input Protocol v2",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v2",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "unstable v2"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen\nCopyright © 2017, 2018 Red Hat, Inc.\nCopyright © 2018       Purism SPC",
+        "CopyrightFile": "",
+        "Description": "Adds support for compositors to act as input methods and send text to applications.",
+        "DownloadLocation": "https://cgit.freedesktop.org/wayland/wayland-protocols/plain/unstable/text-input/text-input-unstable-v3.xml",
+        "Files": "text-input-unstable-v3.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-text-input-unstable-v3",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v3/../../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Text Input Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/text-input/v3",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "unstable v3"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2013-2016 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "The Wayland viewporter extension allows a client to scale or crop a surface without modifying the buffer",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/stable/viewporter/viewporter.xml",
+        "Files": "viewporter.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-viewporter-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/viewporter/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Viewporter Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/viewporter",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor API",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2008-2011 Kristian Høgsberg\nCopyright © 2010-2011 Intel Corporation\nCopyright © 2012-2013 Collabora, Ltd.",
+        "CopyrightFile": "",
+        "Description": "Wayland is a protocol for a compositor to talk to its clients.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland/raw/1.24.0/protocol/wayland.xml",
+        "Files": "wayland.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wayland/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wayland",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "1.24.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2017, NVIDIA CORPORATION. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "Allows clients to request that the compositor creates its EGLStream.",
+        "DownloadLocation": "https://raw.githubusercontent.com/NVIDIA/egl-wayland/1.1.1/wayland-eglstream/wayland-eglstream-controller.xml",
+        "Files": "wl-eglstream-controller.xml",
+        "Homepage": "https://github.com/NVIDIA/egl-wayland",
+        "Id": "wayland-eglstream-controller",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wl-eglstream/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland EGLStream Controller Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wl-eglstream",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor",
+        "SecurityCritical": false,
+        "Version": "1.1.1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2018 Simon Ser\nCopyright © 2019 Ivan Molodetskikht",
+        "CopyrightFile": "",
+        "Description": "This protocol allows a privileged client to control data devices.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wlroots/wlr-protocols/-/raw/master/unstable/wlr-data-control-unstable-v1.xml",
+        "Files": "wlr-data-control-unstable-v1.xml",
+        "Homepage": "https://gitlab.freedesktop.org/wlroots/wlr-protocols/",
+        "Id": "wlr-data-control-unstable-v1-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wlr-data-control/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wlr Data Control Unstable V1 Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wlr-data-control",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "2"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2015, 2016 Red Hat",
+        "CopyrightFile": "",
+        "Description": "The primary selection extension allows copying text by selecting it and pasting it with the middle mouse button.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/unstable/primary-selection/primary-selection-unstable-v1.xml",
+        "Files": "wp-primary-selection-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-primary-selection-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wp-primary-selection/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Primary Selection Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/wp-primary-selection",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2020 Aleix Pol Gonzalez &lt;aleixpol@kde.org&gt;\nCopyright © 2020 Carlos Garnacho &lt;carlosg@gnome.org&gt;",
+        "CopyrightFile": "",
+        "Description": "The xdg-activation protocol provides a way for one client to pass focus to another.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/blob/main/staging/xdg-activation/xdg-activation-v1.xml",
+        "Files": "xdg-activation-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-xdg-activation",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-activation/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland xdg-activation Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-activation",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "unstable v1, version 1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2018 Simon Ser",
+        "CopyrightFile": "",
+        "Description": "The xdg-decoration protocol allows a compositor to announce support for server-side decorations.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/unstable/xdg-decoration/xdg-decoration-unstable-v1.xml",
+        "Files": "xdg-decoration-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-xdg-decoration-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-decoration/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland xdg-decoration Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-decoration",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "unstable v1, version 1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2023 Carlos Garnacho",
+        "CopyrightFile": "",
+        "Description": "Register toplevel as dialogs",
+        "DownloadLocation": "",
+        "Files": "xdg-dialog-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "xdg-dialog-v1",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-dialog/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland Dialog Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-dialog",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2015-2016 Red Hat Inc.",
+        "CopyrightFile": "",
+        "Description": "Allows referencing surfaces of different clients",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/raw/1.25/unstable/xdg-foreign/xdg-foreign-unstable-v2.xml",
+        "Files": "xdg-foreign-unstable-v2.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "xdg-foreign-unstable-v2",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-foreign/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland XDG Foreign Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-foreign",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland platform plugin",
+        "SecurityCritical": false,
+        "Version": "1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2017 Red Hat Inc.",
+        "CopyrightFile": "",
+        "Description": "The XDG Output protocol is an extended way to describe output regions under Wayland",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.18/unstable/xdg-output/xdg-output-unstable-v1.xml",
+        "Files": "xdg-output-unstable-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-xdg-output-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-output/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland XDG Output Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-output",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "unstable v1, version 3"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2008-2013 Kristian Høgsberg\nCopyright © 2013      Rafael Antognolli\nCopyright © 2013      Jasper St. Pierre\nCopyright © 2010-2013 Intel Corporation\nCopyright © 2015-2017 Samsung Electronics Co., Ltd\nCopyright © 2015-2017 Red Hat Inc.\n",
+        "CopyrightFile": "",
+        "Description": "The XDG-Shell protocol is an extended way to manage surfaces under Wayland compositors.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/1.18/",
+        "Files": "xdg-shell.xml",
+        "Homepage": "https://gitlab.freedesktop.org/wayland/wayland-protocols/",
+        "Id": "wayland-xdg-shell-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-shell/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland XDG Shell Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-shell",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "1.18"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2016, 2023 Red Hat\n",
+        "CopyrightFile": "",
+        "Description": "The XDG-System-Bell protocol provides a mechanism for apps to provide visual notification feedback through the compositor.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/1.38/",
+        "Files": "xdg-system-bell-v1.xml",
+        "Homepage": "https://gitlab.freedesktop.org/wayland/wayland-protocols/",
+        "Id": "wayland-xdg-system-bell-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-system-bell/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland XDG System Bell Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-system-bell",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "1.18"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2024 Matthias Klumpp 2024 David Edmundson",
+        "CopyrightFile": "",
+        "Description": "The xdg-toplevel-icon protocol allows a compositor to announce support for window icons.",
+        "DownloadLocation": "https://gitlab.freedesktop.org/wayland/wayland-protocols/raw/1.37/staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml",
+        "Files": "xdg-toplevel-icon-v1.xml",
+        "Homepage": "https://wayland.freedesktop.org",
+        "Id": "wayland-xdg-toplevel-icon-protocol",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-toplevel-icon/../MIT_LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Wayland xdg-toplevel-icon Protocol",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wayland/protocols/xdg-toplevel-icon",
+        "QDocModule": "qtwaylandcompositor",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+        "SecurityCritical": false,
+        "Version": "version 1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 1991-1998 by LCS/Telegraphics.",
+        "CopyrightFile": "",
+        "Description": "Wintab is a de facto API for pointing devices on Windows.",
+        "DownloadLocation": "",
+        "Files": "pktdef.h wintab.h",
+        "Homepage": "",
+        "Id": "wintab",
+        "License": "LCS-Telegraphics License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+        "LicenseId": "LicenseRef-Lcs-Telegraphics",
+        "Name": "Wintab API",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "Upstream http://www.pointing.com/Wintab.html no longer offers updates; treat as final, no relevant CPE and PURL found",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/wintab",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt platform plugin for Windows. Configure with -no-feature-tabletevent to avoid.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2001-2006 Bart Massey, Jamey Sharp, and Josh Triplett.\nCopyright (C) 2006 Peter Hutterer\nCopyright (C) 2013 Daniel Martin\n",
+        "CopyrightFile": "",
+        "Description": "XInput 2 extension for XCB (The X protocol C-language Binding) library.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://xcb.freedesktop.org/",
+        "Id": "xcb-xinput",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/xcb/LICENSE",
+        "LicenseId": "MIT",
+        "Name": "XCB-XInput",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/xcb-xinput?download_url=http://xcb.freedesktop.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/xcb",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in XCB platform plugin if xcb-xinput was not present on the system\n during Qt configuration or -bundled-xcb-xinput switch was used. To force using xcb-xinput from\n the system, pass -no-bundled-xcb-xinput.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:zlib:zlib:1.4:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "(C) 1995-2026 Jean-loup Gailly and Mark Adler",
+        "CopyrightFile": "",
+        "Description": "zlib is a general purpose data compression library.",
+        "DownloadLocation": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+        "Files": "",
+        "Homepage": "https://zlib.net/",
+        "Id": "zlib",
+        "License": "zlib License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/zlib/LICENSE",
+        "LicenseId": "Zlib",
+        "Name": "Data Compression Library (zlib)",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/madler/zlib@v1.4"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/3rdparty/zlib",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Optionally used in Qt Core and development tools. Configure with -system-zlib to avoid.",
+        "SecurityCritical": true,
+        "Version": "1.4"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "To the extent possible under law, Sy Brand has waived all copyright and related or neighboring rights to the expected library. This work is published from: United Kingdom.",
+        "CopyrightFile": "",
+        "Description": "Single header implementation of std::expected with functional-style extensions.",
+        "DownloadLocation": "https://github.com/TartanLlama/expected/blob/41d3e1f48d682992a2230b2a715bca38b848b269/include/tl/expected.hpp",
+        "Files": "qexpected_p.h",
+        "Homepage": "https://github.com/TartanLlama/expected/",
+        "Id": "tlexpected",
+        "License": "Creative Commons Zero v1.0 Universal",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/CC0-1.0.txt",
+        "LicenseId": "CC0-1.0",
+        "Name": "tl::expected",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/corelib/global",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Available as a private type in all Qt modules",
+        "SecurityCritical": false,
+        "Version": "41d3e1f48d682992a2230b2a715bca38b848b269"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+        "CopyrightFile": "",
+        "Description": "Implementation of QAbstractEventDispatcher for macOS.",
+        "DownloadLocation": "",
+        "Files": "qeventdispatcher_cf_p.h",
+        "Homepage": "",
+        "Id": "qeventdispatcher_cf",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "QEventDispatcher on macOS",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/corelib/kernel",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core on macOS.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:apache:tika:*:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright 2026 The Apache Software Foundation",
+        "CopyrightFile": "",
+        "Description": "The Apache Tika MimeTypes list many known MIME types and how to match files (using globs and/or 'magic' rules for the file contents)",
+        "DownloadLocation": "https://github.com/apache/tika/blob/c29724782854bb5a319f4a1940d0828a58ace3f9/tika-core/src/main/resources/org/apache/tika/mime/tika-mimetypes.xml",
+        "Files": "tika-mimetypes.xml",
+        "Homepage": "https://github.com/apache/tika/tree/main/tika-core/src/main/resources/org/apache/tika/mime",
+        "Id": "tika-mimetypes",
+        "License": "Apache License 2.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/Apache-2.0.txt",
+        "LicenseId": "Apache-2.0",
+        "Name": "Apache Tika MimeType Definitions",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/apache/tika@c29724782854bb5a319f4a1940d0828a58ace3f9#tika-core/src/main/resources/org/apache/tika/mime/tika-mimetypes.xml"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/corelib/mimetypes/3rdparty",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Qt Core uses a copy of the Apache Tika MimeType Definitions if shared-mime-info isn't installed on the system.",
+        "SecurityCritical": false,
+        "Version": "c29724782854bb5a319f4a1940d0828a58ace3f9"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 1991-2025 Unicode, Inc.",
+        "CopyrightFile": "",
+        "Description": "The Unicode Character Database (UCD) is a set of files that\n define the Unicode character properties and internal mappings.",
+        "DownloadLocation": "",
+        "Files": "qunicodetables_p.h qunicodetables.cpp",
+        "Homepage": "https://www.unicode.org/ucd/",
+        "Id": "unicode-character-database",
+        "License": "Unicode License Agreement - Data Files and Software (2016)",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/Unicode-3.0.txt",
+        "LicenseId": "Unicode-3.0",
+        "Name": "Unicode Character Database (UCD)",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/corelib/text",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Qt Core uses data obtained from UCD files for working with characters and strings.",
+        "SecurityCritical": false,
+        "Version": "36"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2004-2025 Unicode, Inc.",
+        "CopyrightFile": "",
+        "Description": "The Unicode CLDR provides key building blocks for software to support the\n world's languages, with the largest and most extensive standard repository of locale data\n available.",
+        "DownloadLocation": "",
+        "Files": "qlocale_data_p.h ../time/qtimezoneprivate_data_p.h ../time/qtimezonelocale_data_p.h ../time/qhijricalendar_data_p.h ../time/qjalalicalendar_data_p.h ../time/qromancalendar_data_p.h ../../../util/locale_database/testlocales/localemodel.cpp",
+        "Homepage": "https://cldr.unicode.org/",
+        "Id": "unicode-cldr",
+        "License": "Unicode License v3",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/Unicode-3.0.txt",
+        "LicenseId": "Unicode-3.0",
+        "Name": "Unicode Common Locale Data Repository (CLDR)",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/corelib/text",
+        "QDocModule": "qtcore",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Core (QTimeZone, QLocale).",
+        "SecurityCritical": false,
+        "Version": "v48.2"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:freedesktop:dbus:1.13.12:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (C) 2002, 2003 CodeFactory AB\nCopyright (C) 2004, 2005 Red Hat, Inc.\n",
+        "CopyrightFile": "",
+        "Description": "D-Bus is a message bus system, a simple way for applications to talk to one another.",
+        "DownloadLocation": "",
+        "Files": "dbus_minimal_p.h",
+        "Homepage": "https://www.freedesktop.org/wiki/Software/dbus/",
+        "Id": "libdbus-1-headers",
+        "License": "Academic Free License v2.1, or GNU General Public License v2.0 or later",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/dbus/LICENSE.LIBDBUS-1.txt",
+        "LicenseId": "AFL-2.1 OR GPL-2.0-or-later",
+        "Name": "libdbus-1 headers",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/d-bus/dbus@dbus-1.13.12"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/dbus",
+        "QDocModule": "qtdbus",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Qt D-Bus uses constants and typedefs from libdbus-1 headers.",
+        "SecurityCritical": false,
+        "Version": "1.13.12"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+        "CopyrightFile": "",
+        "Description": "OpenGL header generated from the Khronos OpenGL / OpenGL ES XML API Registry.",
+        "DownloadLocation": "",
+        "Files": "qopenglext.h",
+        "Homepage": "https://www.khronos.org/",
+        "Id": "opengl-headers",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/opengl/LICENSE.KHRONOS.txt",
+        "LicenseId": "MIT",
+        "Name": "OpenGL Headers",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/khronos-opengl-headers?download_url=https://www.khronos.org/?revision=27684"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/opengl",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used on Windows and Linux in the OpenGL related headers of Qt GUI.",
+        "SecurityCritical": false,
+        "Version": "Revision 27684"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+        "CopyrightFile": "",
+        "Description": "OpenGL ES 2 header generated from the Khronos OpenGL / OpenGL ES XML API Registry.",
+        "DownloadLocation": "",
+        "Files": "qopengles2ext.h",
+        "Homepage": "https://www.khronos.org/",
+        "Id": "opengl-es2-headers",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/opengl/LICENSE.KHRONOS.txt",
+        "LicenseId": "MIT",
+        "Name": "OpenGL ES 2 Headers",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/khronos-opengl-es2-headers?download_url=https://www.khronos.org/?revision=27673"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/opengl",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used on Windows and Linux in the OpenGL related headers of Qt GUI.",
+        "SecurityCritical": false,
+        "Version": "Revision 27673"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2000-2016 by David Turner, Robert Wilhelm, and Werner Lemberg.",
+        "CopyrightFile": "",
+        "Description": "FreeType is a freely available software library to render fonts.",
+        "DownloadLocation": "",
+        "Files": "qgrayraster.c",
+        "Homepage": "http://www.freetype.org",
+        "Id": "grayraster",
+        "License": "Freetype Project License or GNU General Public License v2.0 only",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting/../../3rdparty/freetype/LICENSE.txt",
+        "LicenseId": "FTL OR GPL-2.0-only",
+        "Name": "Anti-aliasing rasterizer from FreeType 2",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/freetype-grayraster?download_url=https://www.freetype.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt GUI.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2004, 2005 Daniel M. Duley.\n(C) Carsten Haitzler and various contributors.\n(C) Willem Monsuwe <willem@stack.nl>\n",
+        "CopyrightFile": "",
+        "Description": "Normal smoothscale method, based on Imlib2's smoothscale.",
+        "DownloadLocation": "",
+        "Files": "qimagescale.cpp",
+        "Homepage": "",
+        "Id": "smooth-scaling-algorithm",
+        "License": "BSD 2-clause \"Simplified\" License and Imlib2 License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting/LICENSE.QIMAGETRANSFORM.txt",
+        "LicenseId": "BSD-2-Clause AND Imlib2",
+        "Name": "Smooth Scaling Algorithm",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt Gui (QImage::transformed() functions).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 1987, 1988 X Consortium\nCopyright 1987, 1988 by Digital Equipment Corporation, Maynard, Massachusetts.\n",
+        "CopyrightFile": "",
+        "Description": "Code from X11's region.h, Region.c, poly.h, and PolyReg.c",
+        "DownloadLocation": "",
+        "Files": "qregion.cpp",
+        "Homepage": "https://www.x.org/",
+        "Id": "xserverhelper",
+        "License": "X11 License and Historical Permission Notice and Disclaimer",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting/LICENSE.XCONSORTIUM.txt",
+        "LicenseId": "X11 AND HPND",
+        "Name": "X Server helper",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/xserverhelper?download_url=https://www.x.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/painting",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt GUI (QRegion).",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2015 Microsoft",
+        "CopyrightFile": "",
+        "Description": "Compute shader for mipmap generation from MiniEngine in DirectX-Graphics-Samples",
+        "DownloadLocation": "",
+        "Files": "mipmap.hlsl",
+        "Homepage": "https://github.com/microsoft/DirectX-Graphics-Samples",
+        "Id": "rhi-miniengine-d3d12-mipmap",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/rhi/LICENSE.MiniEngine.txt",
+        "LicenseId": "MIT",
+        "Name": "Mipmap generator for D3D12",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/microsoft/DirectX-Graphics-Samples@0aa79bad78992da0b6a8279ddb9002c1753cb849"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/rhi",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Compute shader for mipmap generation with Direct 3D 12",
+        "SecurityCritical": false,
+        "Version": "0aa79bad78992da0b6a8279ddb9002c1753cb849"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2002, 2003, 2005, 2006, 2008, 2010, 2015 Adobe Systems",
+        "CopyrightFile": "",
+        "Description": "Provides standardized names for glyphs.",
+        "DownloadLocation": "",
+        "Files": "qfontsubset_agl.cpp",
+        "Homepage": "https://github.com/adobe-type-tools/agl-aglfn",
+        "Id": "aglfn",
+        "License": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/text/LICENSE.AGLFN.txt",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Adobe Glyph List For New Fonts",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/adobe-type-tools/agl-aglfn@0276763a3cdf204a1badc283d90f5bc7ac13130d"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/text",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used by PDF generator to make it easier for reader applications to resolve  the original contents of rendered text.",
+        "SecurityCritical": false,
+        "Version": "1.7"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright 2002 USC/Information Sciences Institute",
+        "CopyrightFile": "",
+        "Description": "Some code for arc handling is derived from code from the XSVG project.",
+        "DownloadLocation": "https://cairographics.org/snapshots/xsvg-0.2.1.tar.gz",
+        "Files": "qguisvg.cpp",
+        "Homepage": "https://cairographics.org/snapshots/",
+        "Id": "xsvg",
+        "License": "Historical Permission Notice and Disclaimer - sell variant",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/util/LICENSE.XSVG.txt",
+        "LicenseId": "HPND-sell-variant",
+        "Name": "XSVG",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/util",
+        "QDocModule": "qtsvg",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt GUI library.",
+        "SecurityCritical": true,
+        "Version": "0.2.1"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:khronos:vulkan:1.4.308:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 2015-2025 The Khronos Group Inc.",
+        "CopyrightFile": "",
+        "Description": "Vulkan XML API Registry.",
+        "DownloadLocation": "",
+        "Files": "vk.xml",
+        "Homepage": "https://www.khronos.org/",
+        "Id": "vulkan-xml-spec",
+        "License": "Apache License 2.0 or MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/gui/vulkan/LICENSE.txt",
+        "LicenseId": "Apache-2.0 OR MIT",
+        "Name": "Vulkan API Registry",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/KhronosGroup/Vulkan-Docs@v1.4.308?download_url=https://github.com/KhronosGroup/Vulkan-Docs/blob/v1.4.308/xml/vk.xml"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/gui/vulkan",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used to dynamically generate the sources for the QVulkan(Device)Functions classes.",
+        "SecurityCritical": false,
+        "Version": "1.4.308"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+        "CopyrightFile": "",
+        "Description": "Allows Qt to integrate into Apple's Cocoa API.",
+        "DownloadLocation": "",
+        "Files": "qcocoaapplication.h qcocoaapplication.mm qcocoaapplicationdelegate.h qcocoaapplicationdelegate.mm qcocoaeventdispatcher.h qcocoaeventdispatcher.mm qcocoaintrospection.h qcocoaintrospection.mm qcocoasystemtrayicon.mm",
+        "Homepage": "",
+        "Id": "cocoa-platform-plugin",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/plugins/platforms/cocoa/LICENSE.COCOA.txt",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Cocoa Platform Plugin",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/plugins/platforms/cocoa",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Code used in the Qt Platform Abstraction (QPA) for macOS.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright © 2000-2024 Kitware, Inc. and Contributors",
+        "CopyrightFile": "",
+        "Description": "CMake helpers for running CMake tests.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://cmake.org/",
+        "Id": "cmake-runcmake-test-modules",
+        "License": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/testinternal/3rdparty/cmake/Copyright.txt",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "cmake-runcmake-test-modules",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/testinternal/3rdparty/cmake",
+        "QDocModule": "qttestinternals_private",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used as part of the build system.",
+        "SecurityCritical": false,
+        "Version": "3.31.5"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2022 Two Blue Cubes Ltd. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "Catch2 is a multi-paradigm test framework for C++.",
+        "DownloadLocation": "",
+        "Files": "catch_p.h",
+        "Homepage": "https://github.com/catchorg/Catch2",
+        "Id": "catch2",
+        "License": "Boost Software License 1.0",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/catch2/LICENSE.txt",
+        "LicenseId": "BSL-1.0",
+        "Name": "Catch2",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/catchorg/Catch2@v2.13.10"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/catch2",
+        "QDocModule": "qttestlib",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "A standalone header file used for testing of the Qt Test module. Shipped in the private QtTest include directory for convenience.",
+        "SecurityCritical": false,
+        "Version": "2.13.10"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2003, 2007-14 Matteo Frigo\nCopyright (c) 2003, 2007-14 Massachusetts Institute of Technology\n",
+        "CopyrightFile": "",
+        "Description": "Enables access to the CPU's cycle counters.",
+        "DownloadLocation": "",
+        "Files": "cycle_p.h",
+        "Homepage": "http://fftw.org/",
+        "Id": "cycle",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/cycle/LICENSE.txt",
+        "LicenseId": "MIT",
+        "Name": "Cycle",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/FFTW/fftw3@fftw-3.3.11"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/cycle",
+        "QDocModule": "qttestlib",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the Qt Test module.",
+        "SecurityCritical": false,
+        "Version": "3.3.11"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2008-2009, Linutronix GmbH, Thomas Gleixner <tglx@kernel.org>\nCopyright (C) 2008-2011, Red Hat, Inc., Ingo Molnar\nCopyright (C) 2008-2011, Red Hat, Inc., Peter Zijlstra\n",
+        "CopyrightFile": "",
+        "Description": "Allows access to the Linux kernel's performance events.",
+        "DownloadLocation": "",
+        "Files": "perf_event_p.h",
+        "Homepage": "https://www.kernel.org",
+        "Id": "linuxperf",
+        "License": "GNU General Public License v2.0 only with Linux Syscall Note",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/linux/LICENSE.txt",
+        "LicenseId": "GPL-2.0-only WITH Linux-syscall-note",
+        "Name": "Linux Performance Events",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/torvalds/linux@v7.0#include/uapi/linux/perf_event.h"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/linux",
+        "QDocModule": "qttestlib",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used on Linux and Android in the Qt Test module.",
+        "SecurityCritical": false,
+        "Version": "7.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2000-2017 Julian Seward\nCopyright (C) 2003-2017 Josef Weidendorfer.\n",
+        "CopyrightFile": "",
+        "Description": "An instrumentation framework for building dynamic analysis tools.",
+        "DownloadLocation": "",
+        "Files": "valgrind_p.h callgrind_p.h",
+        "Homepage": "http://valgrind.org/",
+        "Id": "valgrind",
+        "License": "BSD 4-clause \"Original\" or \"Old\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/valgrind/LICENSE.txt",
+        "LicenseId": "BSD-4-Clause",
+        "Name": "Valgrind",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/valgrind@3.25.1?download_url=https://valgrind.org/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/src/testlib/3rdparty/valgrind",
+        "QDocModule": "qttestlib",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used on Linux ond MacOS in the Qt Test module.",
+        "SecurityCritical": false,
+        "Version": "3.25.1"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2026 Entry Index First Authors",
+        "CopyrightFile": "",
+        "Description": "First attribution entry.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://qt-project.org/SbomTest/entry-index-first",
+        "Id": "entry-index-first",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/MIT.txt",
+        "LicenseId": "MIT",
+        "Name": "Entry Index First",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/sbomtest/entry-index-first@1.0.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index",
+        "QDocModule": "",
+        "QtParts": [
+            "tests"
+        ],
+        "QtUsage": "Used for testing SBOM ATTRIBUTION_ENTRY_INDEX handling.",
+        "SecurityCritical": false,
+        "Version": "1.0.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2026 Entry Index Second Authors",
+        "CopyrightFile": "",
+        "Description": "Second attribution entry.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://qt-project.org/SbomTest/entry-index-second",
+        "Id": "entry-index-second",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/MIT.txt",
+        "LicenseId": "MIT",
+        "Name": "Entry Index Second",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/sbomtest/entry-index-second@2.0.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index",
+        "QDocModule": "",
+        "QtParts": [
+            "tests"
+        ],
+        "QtUsage": "Used for testing SBOM ATTRIBUTION_ENTRY_INDEX handling.",
+        "SecurityCritical": false,
+        "Version": "2.0.0"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2026 Entry Index Third Authors",
+        "CopyrightFile": "",
+        "Description": "Third attribution entry.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://qt-project.org/SbomTest/entry-index-third",
+        "Id": "entry-index-third",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/MIT.txt",
+        "LicenseId": "MIT",
+        "Name": "Entry Index Third",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/sbomtest/entry-index-third@3.0.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index",
+        "QDocModule": "",
+        "QtParts": [
+            "tests"
+        ],
+        "QtUsage": "Used for testing SBOM ATTRIBUTION_ENTRY_INDEX handling.",
+        "SecurityCritical": false,
+        "Version": "3.0.0"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:sbomtest:parent:1.2.3:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (C) 2026 Sbom Test Parent Authors\nCopyright (C) 2026 Sbom Test Parent Contributors\n",
+        "CopyrightFile": "",
+        "Description": "First attribution entry, has a PURL and a CPE.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://qt-project.org/SbomTest/parent",
+        "Id": "sbom-test-parent",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/MIT.txt",
+        "LicenseId": "MIT",
+        "Name": "Sbom Test Parent",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/sbomtest/parent@1.2.3",
+            "pkg:generic/sbomtest/parent@1.2.3"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry",
+        "QDocModule": "",
+        "QtParts": [
+            "tests"
+        ],
+        "QtUsage": "Used for testing SBOM attribution handling.",
+        "SecurityCritical": false,
+        "Version": "1.2.3"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (C) 2026 Sbom Test Child Authors",
+        "CopyrightFile": "",
+        "Description": "Second attribution entry, has neither a PURL nor a CPE.",
+        "DownloadLocation": "",
+        "Files": "",
+        "Homepage": "https://qt-project.org/SbomTest/child",
+        "Id": "sbom-test-child",
+        "License": "BSD 3-Clause New or Revised License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/LICENSES/BSD-3-Clause.txt",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "Sbom Test Child",
+        "Origin": "InSource",
+        "PURL": [
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry",
+        "QDocModule": "",
+        "QtParts": [
+            "tests"
+        ],
+        "QtUsage": "Used for testing SBOM attribution handling.",
+        "SecurityCritical": false,
+        "Version": "9.9.9"
+    },
+    {
+        "CPE": [
+        ],
+        "Copyright": "Copyright (c) 2017 itmeo",
+        "CopyrightFile": "",
+        "Description": "WebGradients is a free collection of 180 linear gradients.",
+        "DownloadLocation": "",
+        "Files": "webgradients.css",
+        "Homepage": "https://webgradients.com/",
+        "Id": "webgradients",
+        "License": "MIT License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtbase/util/gradientgen/LICENSE.WEBGRADIENTS.txt",
+        "LicenseId": "MIT",
+        "Name": "WebGradients",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:generic/webgradients?download_url=https://webgradients.com/"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtbase/util/gradientgen",
+        "QDocModule": "qtgui",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in Qt GUI to provide presets for QGradient.",
+        "SecurityCritical": false,
+        "Version": ""
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:libtiff:libtiff:4.7.2:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 1988-1997 Sam Leffler\nCopyright (c) 1991-1997 Silicon Graphics, Inc.",
+        "CopyrightFile": "",
+        "Description": "",
+        "DownloadLocation": "https://download.osgeo.org/libtiff/tiff-4.7.2.tar.gz",
+        "Files": "",
+        "Homepage": "http://www.simplesystems.org/libtiff/",
+        "Id": "libtiff",
+        "License": "libtiff License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtimageformats/src/3rdparty/libtiff/COPYRIGHT",
+        "LicenseId": "libtiff",
+        "Name": "TIFF Software Distribution (libtiff)",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:gitlab/libtiff/libtiff@v4.7.2"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtimageformats/src/3rdparty/libtiff",
+        "QDocModule": "qtimageformats",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the qtiff image plugin if no system libtiff is found.",
+        "SecurityCritical": true,
+        "Version": "4.7.2"
+    },
+    {
+        "CPE": [
+            "cpe:2.3:a:webmproject:libwebp:1.6.0:*:*:*:*:*:*:*"
+        ],
+        "Copyright": "Copyright (c) 2010, Google Inc. All rights reserved.",
+        "CopyrightFile": "",
+        "Description": "WebP is a new image format that provides lossless and lossy compression for images on the web.",
+        "DownloadLocation": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+        "Files": "",
+        "Homepage": "https://developers.google.com/speed/webp/",
+        "Id": "libwebp",
+        "License": "BSD 3-clause \"New\" or \"Revised\" License",
+        "LicenseFile": "C:/Qt/6.12.1/Src/qtimageformats/src/3rdparty/libwebp/COPYING",
+        "LicenseId": "BSD-3-Clause",
+        "Name": "WebP (libwebp)",
+        "Origin": "InSource",
+        "PURL": [
+            "pkg:github/webmproject/libwebp@v1.6.0"
+        ],
+        "PackageComment": "",
+        "Path": "C:/Qt/6.12.1/Src/qtimageformats/src/3rdparty/libwebp",
+        "QDocModule": "qtimageformats",
+        "QtParts": [
+            "libs"
+        ],
+        "QtUsage": "Used in the qwebp image plugin if no system libwebp is found.",
+        "SecurityCritical": true,
+        "Version": "1.6.0"
+    }
+]
