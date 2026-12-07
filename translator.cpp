@@ -283,7 +283,29 @@ void Translator::translateNextPart(const std::shared_ptr<Request> &request, bool
         server_.setWorkingDirectory(dir.absolutePath());
         server_.setStandardOutputFile(QProcess::nullDevice());
         server_.setStandardErrorFile(QProcess::nullDevice());
-        server_.start(exe, {QStringLiteral("-m"), model, QStringLiteral("--host"), QStringLiteral("127.0.0.1"), QStringLiteral("--port"), QString::number(port_), QStringLiteral("-ngl"), QStringLiteral("99"), QStringLiteral("-c"), QStringLiteral("2048"), QStringLiteral("-np"), QStringLiteral("1"), QStringLiteral("--jinja")});
+        QString gpuLayers = QStringLiteral("99");
+
+        QFile backendFile(dir.filePath(QStringLiteral("backend.txt")));
+
+        if (backendFile.open(QIODevice::ReadOnly)) {
+            const QString backend =
+                QString::fromUtf8(backendFile.readAll()).trimmed();
+
+            if (backend.compare(QStringLiteral("CPU"),
+                                Qt::CaseInsensitive) == 0) {
+                gpuLayers = QStringLiteral("0");
+                                }
+        }
+
+        server_.start(exe, {
+            QStringLiteral("-m"), model,
+            QStringLiteral("--host"), QStringLiteral("127.0.0.1"),
+            QStringLiteral("--port"), QString::number(port_),
+            QStringLiteral("-ngl"), gpuLayers,
+            QStringLiteral("-c"), QStringLiteral("2048"),
+            QStringLiteral("-np"), QStringLiteral("1"),
+            QStringLiteral("--jinja")
+        });
     }
     QNetworkRequest query(QUrl(QStringLiteral("http://127.0.0.1:%1/v1/chat/completions").arg(port_)));
     query.setHeader(QNetworkRequest::ContentTypeHeader, QStringLiteral("application/json"));
