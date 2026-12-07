@@ -1,37 +1,56 @@
-# osu! Translator v0.1
+﻿# osu! Translator — Crimson Sakura
 
-Приложение для Windows 11 распознаёт видимый чат комнаты osu!lazer и показывает переводы поверх игры. Для запуска откройте `release/osu! Translator.exe`. Храните EXE вместе с DLL и каталогами плагинов из `release`.
+![Version](https://img.shields.io/badge/version-0.7.0-red)
+![Platform](https://img.shields.io/badge/platform-Windows%2011-blue)
+![Language](https://img.shields.io/badge/C%2B%2B-Qt6-purple)
 
-## Первый запуск
+An unofficial AI-powered real-time chat translator for osu!lazer.
 
-1. Запустите osu!lazer в оконном или безрамочном режиме и откройте комнату мультиплеера. Дождитесь нескольких видимых сообщений.
-2. В переводчике нажмите **Настроить область чата**. За четыре секунды переключитесь обратно в osu!lazer. Переводчик откроет снимок для настройки.
-3. В режиме **Захват** обведите строки чата с именами. Оставьте заголовок, соседние панели и поле ввода за пределами выделения. В режиме **Граница имени** поставьте жёлтую линию сразу перед началом текста сообщений. В режиме **Оверлей** обведите место вывода или воспользуйтесь кнопкой **Оверлей поверх чата**. Сохраните.
-4. Нажмите **Start** и вернитесь в игру. Выберите **Stop** для остановки. Кнопки закрытия и сворачивания используют трей. Для завершения выберите **Выход** в меню значка.
+## Features
 
-Исходный язык текста определяется автоматически. Режим **Авто** использует английский и русский пакеты Windows OCR, если оба установлены. Для других письменностей выберите подходящий установленный пакет. При необходимости установите компонент распознавания текста в **Параметры → Время и язык → Язык и регион → Параметры языка**, затем перезапустите переводчик. Повторите настройку области после существенного изменения размера игрового окна, масштаба интерфейса или расположения чата.
+- Real-time incoming chat translation
+- Outgoing message translation
+- Local AI powered by Qwen3
+- Automatic language detection
+- Customizable OCR capture region
+- In-game translation overlay
+- NVIDIA CUDA, Vulkan and CPU backends
+- Automatic AI setup
+- Crimson Sakura interface
+- No API key or subscription required
 
-## Как это работает
+## Installation
 
-Официальный чат API osu!web поддерживает получение сообщений комнаты с `chat.read`. Этот scope предполагает бота или владельца зарегистрированного OAuth-приложения, действующего от своего имени. Для переносимой программы без настройки OAuth чтение чата реализовано через захват видимых пикселей и Windows OCR. [Чат API](https://osu.ppy.sh/docs/#using-chat), [области доступа OAuth](https://osu.ppy.sh/docs/#scopes), [API мультиплеера](https://ppy.sh/osu-server-spectator/referee-hub-api.html).
+1. Download the installer from GitHub Releases.
+2. Run osu-Translator-Setup.exe.
+3. Wait for the AI model and engine to download.
+4. Launch osu! Translator.
+5. Configure the chat capture region and press Start.
 
-Программа сопоставляет колонки по координатам OCR. Имя берётся из распознанного текста и может содержать ошибки OCR, особенно при мелком шрифте. К переводу идут тела сообщений. Повторы распознаются по нормализованным имени и тексту в рамках текущего окна игры и языка назначения. Уже обработанные пары хранятся в памяти с ограничением в 4096 записей. Оверлей скрывается вне активного окна игры. Пауза во время прохождения использует заголовок окна и также срабатывает при просмотре повтора, тестировании и редактировании карты. [Разметка чата](https://github.com/ppy/osu/blob/master/osu.Game/Online/Chat/StandAloneChatDisplay.cs), [заголовок окна](https://github.com/ppy/osu/blob/master/osu.Game/OsuGame.cs#L869-L893).
+## System Requirements
 
-Перевод без ключа и подписки использует общедоступный недокументированный веб-эндпоинт Google Translate, доступность которого может меняться. Если он не отвечает и исходный язык известен, программа пробует MyMemory. У MyMemory есть лимит 5000 символов в сутки для анонимного использования. Провайдерам отправляется только текст реплики. Распознавание снимков и определение языка Windows ELS выполняются локально. [MyMemory API](https://mymemory.translated.net/doc/spec.php), [лимиты MyMemory](https://mymemory.translated.net/doc/usagelimits.php).
+- Windows 11 (64-bit)
+- Internet connection for initial AI setup
+- Supported GPU or CPU backend
+- Windows OCR language packages
 
-## Сборка и проверки
-
-Нужны Qt 6.5+ с модулями Core, Gui, Widgets, Network и Concurrent, компилятор C++20 и CMake 3.21+. Для сборки MinGW добавьте каталог компилятора и Ninja в `PATH`.
-
-```powershell
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=C:/Qt/6.9.0/mingw_64
-cmake --build build
-ctest --test-dir build --output-on-failure
-```
-
-Для тестов в `PATH` нужен каталог `bin` Qt, а в `QT_PLUGIN_PATH` можно указать его каталог `plugins`. Автоматическая проверка OCR использует установленный пакет en-US. Тест `build/component_tests.exe --live-translation` проверяет реальный англо-русский перевод и требует сети. Сценарий `tests/chat-window.ps1 -AutoAdvance` открывает локальную имитацию окна игры. В ней F2 добавляет сообщение, F3 переключает видимость чата и заголовок прохождения карты. Тест `build/component_tests.exe --fixture` проверяет захват и чтение строк этого окна, пока оно активно.
-
-Для упаковки скопируйте EXE в `release`, выполните `windeployqt --release` для этого EXE и оставьте рядом библиотеки среды выполнения используемого компилятора.
-## User Guide / Инструкция
+## User Guides
 
 [English](README_EN.md) | [Русский](README_RU.md)
+
+## Technology
+
+- C++20
+- Qt 6
+- Windows OCR
+- llama.cpp
+- Qwen3-4B
+
+## Disclaimer
+
+This is an independent project and is not affiliated with
+or endorsed by osu!, ppy or its developers.
+
+## Release
+
+Current version: 0.7.0 — Crimson Sakura
