@@ -16,3 +16,16 @@
 
 /dist/
 /installer-output/
+
+# Unused legacy assets
+/determination.ttf
+/frisk.jpg
+/heart.ico
+/heart.png
+
+# Unused font resources
+/Exo2-Italic-VariableFont_wght.ttf
+/Exo2-VariableFont_wght.ttf
+/OFL.txt
+/README.txt
+/static/

@@ -1,14 +1,14 @@
 [Setup]
 AppId=OsuTranslator
 AppName=osu! Translator
-AppVersion=0.6.2
+AppVersion=0.7.0
 AppPublisher=filorihold-collab
 AppPublisherURL=https://github.com/filorihold-collab/osu-translator
 DefaultDirName={localappdata}\Programs\osu! Translator
 DefaultGroupName=osu! Translator
 OutputDir=installer-output
 OutputBaseFilename=osu-Translator-Setup
-SetupIconFile=heart.ico
+SetupIconFile=moon.ico
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern

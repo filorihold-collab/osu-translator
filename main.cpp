@@ -57,19 +57,37 @@ void diagnostic(const QString &kind, const QString &value)
     else qWarning() << file.fileName() << file.errorString();
 }
 
-class Artwork final : public QWidget {
-    QPixmap art_{QStringLiteral(":/icons/frisk.jpg")};
-protected:
-    void paintEvent(QPaintEvent *) override {
-        QPainter p(this); p.fillRect(rect(), Qt::black);
-        p.setRenderHint(QPainter::SmoothPixmapTransform);
-        if (art_.isNull()) return;
-        const QSize size = art_.size().scaled(this->size(), Qt::KeepAspectRatio);
-        p.drawPixmap(QRect(QPoint((width()-size.width())/2, (height()-size.height())/2), size), art_);
-    }
-public:
-    using QWidget::QWidget;
-};
+    class Artwork final : public QWidget {
+        QPixmap art_{QStringLiteral(":/icons/background.jpg")};
+
+    protected:
+        void paintEvent(QPaintEvent *) override {
+            QPainter p(this);
+            p.fillRect(rect(), Qt::black);
+            p.setRenderHint(QPainter::SmoothPixmapTransform);
+
+            if (art_.isNull()) return;
+
+            const QSize size = art_.size().scaled(
+                this->size(),
+                Qt::KeepAspectRatioByExpanding
+            );
+
+            p.drawPixmap(
+                QRect(
+                    QPoint(
+                        (width() - size.width()) / 2,
+                        (height() - size.height()) / 2
+                    ),
+                    size
+                ),
+                art_
+            );
+        }
+
+    public:
+        using QWidget::QWidget;
+    };
 
 class HoverButton final : public QPushButton {
     QVariantAnimation animation_;
@@ -104,7 +122,67 @@ public:
         setWindowIcon(QApplication::windowIcon());
         setMinimumSize(760, 440);
         resize(900, 550);
-        setStyleSheet(QStringLiteral("QWidget { background-color: black; color: white; } QLabel { background: transparent; border: none; } QPushButton { border: 1px solid transparent; padding: 8px; background: transparent; color: white; } QPushButton:hover, QPushButton:focus { border: 1px solid white; } QPushButton:disabled { color: #777; border-color: transparent; } QComboBox { background: transparent; color: white; border: 1px solid transparent; padding: 5px; } QComboBox:hover, QComboBox:focus { border: 1px solid white; } QComboBox::drop-down { border: none; } QComboBox QAbstractItemView { background: black; color: white; selection-background-color: #444; }"));
+        setStyleSheet(QStringLiteral(R"(
+    QWidget {
+        background: transparent;
+        color: white;
+    }
+
+    QLabel {
+        background: transparent;
+        border: none;
+    }
+
+    QPushButton {
+        background: rgba(0, 0, 0, 150);
+        border: 1px solid rgba(200, 30, 50, 140);
+        border-radius: 6px;
+        padding: 8px;
+        color: white;
+    }
+
+    QPushButton:hover, QPushButton:focus {
+        background: rgba(170, 0, 30, 160);
+        border: 1px solid #ff304f;
+    }
+
+    QPushButton:pressed {
+        background: #900020;
+    }
+
+    QPushButton:disabled {
+        color: #777;
+        background: rgba(0, 0, 0, 90);
+        border-color: transparent;
+    }
+
+    QComboBox {
+        background: rgba(0, 0, 0, 180);
+        color: white;
+        border: 1px solid #555;
+        border-radius: 5px;
+        padding: 5px;
+    }
+
+    QComboBox:hover, QComboBox:focus {
+        border: 1px solid #ff304f;
+    }
+
+    QComboBox::drop-down {
+        border: none;
+    }
+
+    QComboBox QAbstractItemView {
+        background: #151515;
+        color: white;
+        selection-background-color: #a00025;
+    }
+
+    QMenu, QDialog, QMessageBox {
+        background: #151515;
+        color: white;
+    }
+)"));
         english_ = settings_.value(QStringLiteral("uiLanguage"), QStringLiteral("ru")).toString() == QStringLiteral("en");
         clock_.start();
         const QRectF defaultArea = capture::defaultChatRegion();
@@ -116,18 +194,53 @@ public:
         auto *root = new QVBoxLayout(this);
         auto *header = new QHBoxLayout;
         auto *heading = new QLabel(QStringLiteral("osu! Translator"), this);
-        QFont headingFont = heading->font(); headingFont.setPointSize(18); headingFont.setBold(true); heading->setFont(headingFont);
-        header->addWidget(heading); header->addStretch();
+        QFont headingFont = heading->font(); headingFont.setPointSize(22); headingFont.setBold(true); heading->setFont(headingFont);
+        auto *logo = new QLabel(this);
+
+        logo->setPixmap(
+            QPixmap(":/icons/moon.png").scaled(
+                36, 36,
+                Qt::KeepAspectRatio,
+                Qt::SmoothTransformation
+            )
+        );
+
+        logo->setFixedSize(36, 36);
+
+        header->addWidget(logo);
+        header->addWidget(heading);
+        header->addStretch();
         auto *languageSwitch = new QComboBox(this);
         languageSwitch->addItems({QStringLiteral("RU"), QStringLiteral("EN")});
         languageSwitch->setCurrentIndex(english_ ? 1 : 0);
         header->addWidget(languageSwitch); root->addLayout(header);
         auto *body = new QHBoxLayout; root->addLayout(body, 1);
-        auto *left = new QWidget(this); left->setMaximumWidth(490);
-        body->addWidget(left, 6);
+        auto *left = new QWidget(this);
+        left->setMaximumWidth(490);
+        left->setObjectName("controlPanel");
+        left->setAttribute(Qt::WA_StyledBackground);
+
+        left->setStyleSheet(
+            "#controlPanel {"
+            "background-color: rgba(0, 0, 0, 155);"
+            "border-radius: 12px;"
+            "}"
+        );
+        body->addWidget(left, 6, Qt::AlignTop);
         auto *background = new Artwork(this);
-        background->setMinimumWidth(220);
-        body->addWidget(background, 4);
+        background->setGeometry(rect());
+        background->setAttribute(Qt::WA_TransparentForMouseEvents);
+        background->lower();
+
+        connect(&backgroundTimer_, &QTimer::timeout,
+                this, [this, background] {
+            if (background->geometry() != rect())
+                background->setGeometry(rect());
+        });
+
+        backgroundTimer_.start(50);
+
+        body->addStretch(4);
         auto *layout = new QVBoxLayout(left);
         status_ = new QLabel(this);
         status_->setWordWrap(true);
@@ -618,6 +731,7 @@ private:
     QFutureWatcher<capture::OcrResult> scan_;
     QElapsedTimer clock_;
     QTimer timer_;
+    QTimer backgroundTimer_;
     QImage lastFrame_;
     QSet<QString> seen_;
     QQueue<QString> order_;
@@ -650,7 +764,7 @@ int main(int argc, char *argv[])
     QApplication app(argc, argv);
 
     const int fontId = QFontDatabase::addApplicationFont(
-        QStringLiteral(":/fonts/determination.ttf")
+        QStringLiteral(":/fonts/Exo2-Medium.ttf")
     );
 
     if (fontId >= 0) {
@@ -661,7 +775,7 @@ int main(int argc, char *argv[])
             app.setFont(QFont(families.first(), 11));
         }
     } else {
-        qWarning() << "Failed to load Determination font";
+        qWarning() << "Failed to load Exo 2 font";
     }
 
     if (app.arguments().contains(QStringLiteral("--debug-translation")))
@@ -669,12 +783,12 @@ int main(int argc, char *argv[])
 
     diagnostic(QStringLiteral("startup"),
         QDateTime::currentDateTime().toString(Qt::ISODate)
-        + QStringLiteral(" v0.6.1"));
+        + QStringLiteral(" v0.7.0"));
 
-    QIcon heart(QStringLiteral(":/icons/heart.png"));
+    QIcon heart(QStringLiteral(":/icons/moon.png"));
 
     if (heart.isNull())
-        heart = QIcon(QStringLiteral(":/icons/heart.ico"));
+        heart = QIcon(QStringLiteral(":/icons/moon.ico"));
 
     app.setWindowIcon(heart);
 
@@ -684,7 +798,7 @@ int main(int argc, char *argv[])
 
     QCoreApplication::setOrganizationName(QStringLiteral("osu-Translator"));
     QCoreApplication::setApplicationName(QStringLiteral("osu! Translator"));
-    QCoreApplication::setApplicationVersion(QStringLiteral("0.6.1"));
+    QCoreApplication::setApplicationVersion(QStringLiteral("0.7.0"));
 
     app.setQuitOnLastWindowClosed(
         !QSystemTrayIcon::isSystemTrayAvailable());

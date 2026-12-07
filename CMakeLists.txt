@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(OsuTranslator VERSION 0.6.0 LANGUAGES CXX)
+project(OsuTranslator VERSION 0.7.0 LANGUAGES CXX)
 
 if(NOT WIN32)
     message(FATAL_ERROR "osu! Translator requires Windows 11.")
@@ -17,10 +17,18 @@ target_link_libraries(translator_components PUBLIC Qt6::Gui Qt6::Network PRIVATE
 target_compile_definitions(translator_components PUBLIC NOMINMAX WIN32_LEAN_AND_MEAN UNICODE _UNICODE _WIN32_WINNT=0x0A00)
 
 qt_add_executable(OsuTranslator WIN32 main.cpp overlay.cpp overlay.h regiondialog.cpp regiondialog.h)
-qt_add_resources(OsuTranslator "app_icons" PREFIX "/icons" FILES heart.png heart.ico frisk.jpg)
+qt_add_resources(OsuTranslator "app_icons"
+        PREFIX "/icons"
+        FILES
+        moon.png
+        moon.ico
+        background.jpg
+)
+
 qt_add_resources(OsuTranslator "app_fonts"
         PREFIX "/fonts"
-        FILES determination.ttf
+        FILES
+        Exo2-Medium.ttf
 )
 target_link_libraries(OsuTranslator PRIVATE translator_components Qt6::Widgets Qt6::Concurrent)
 set_target_properties(OsuTranslator PROPERTIES OUTPUT_NAME "osu! Translator")
