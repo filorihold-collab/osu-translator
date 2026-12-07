@@ -1,0 +1,15 @@
+/.deps/
+/build/
+/release/
+/.idea/
+
+/cmake-build-*/
+/ai/
+*.gguf
+*.dll
+*.exe
+*.log
+*.part
+
+*.zip
+*.res

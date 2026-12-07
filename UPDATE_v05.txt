@@ -1,0 +1,3 @@
+v0.5.0 experimental patch. Keep cmake-build-debug/ai intact.
+Incoming: automatic target Russian; pure Russian skipped. Other scripts require installed Windows OCR language; auto OCR still English/Russian.
+Outgoing: configure input rectangle separately (capture mode), choose target in main window, Start. Panel OCR reads draft, Copy copies, Replace attempts Ctrl+A/Ctrl+V after clicking calibrated input. Never sends Enter. Replace is experimental; use Copy if it fails. Clipboard is overwritten. Only calibrate actual chat input, not other controls. Caret blink may prevent Replace safety check. Windows compilation and live OCR not tested here.
